@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 80px;
+    align-items: center;
+    color:red;
+}
+
+.nav-bar h1{
+    font-size: 20px;
+    color: rgb(190, 27, 27);
+}
+
+.links{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover{
+    color: #ff6a00;
+    transition: 0.3s;
+}
+
+.btn{
+    padding: 10px 18px;
+    background-color: #ff6a00;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 14px;
+    border-radius: 30px;
+}
+.btn:hover{
+    color: #ff6a00;
+    background: #fff;
+    border: 1px solid #ff6a00;
+    transition: 0.3s;
+}
+
+.container{
+    display: flex;
+    padding: 80px 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text{
+    max-width: 520px;
+}
+
+.text h1{
+    font-size: 48px;
+    line-height: 1.1;
+
+}
+
+span{
+    color: #ff6a00;
+}
+
+.text p{
+    color: #777777;
+    font-size: 15px;
+    margin-top: 20px;
+
+}
+.btn1{
+    padding: 10px 18px;
+    background-color: #ff6a00;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    margin-top: 15px;
+    border-radius: 30px;
+}
+
+.image img{
+    width: 500px;
+}
+
+.Services{
+    padding: 30px 50px;
+    text-align: center;
+}
+
+.Services h2{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.Services p{
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.service-cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+}
+.service-card{
+    width: 220px;
+    padding: 25px 20px;
+    background-color: #fff;
+    box-shadow: 0 5px 15px rgba(206, 24, 24, 0.285);
+    text-align: left;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.icon{
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    
+}
+
+
+
+.yellow{
+    background-color: yellowgreen;
+}
+.green{
+    background-color: green;
+}
+.blue{
+    background-color: blue;
+}
+.red{
+    background-color: red;
+}
+
+.service-card h3{
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+
+}
+
+.service-cards p{
+    font-size: 14px;
+    color:#777;
+}
+.service-cards a{
+font-size: 12px;
+color: #100e0e;
+text-decoration:none;
+
+}
+.service-card:hover{
+    transform: translateX(-5px);
+
+}
+
+.svcs{
+   display: flex;
+   justify-content: space-between;
+   padding: 80px 100px;
+   align-items: center;
+
+}
+.svcs-item{
+    max-width: 500px;
+    
+}
+.svcs-item h1{
+    color: black;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.svcs-item p{
+    color: rgb(77, 73, 73);
+    font-size: 15px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    
+}
+
+
+.imagge img{
+width: 380px;
+}
+
+
+.svj{
+    padding: 80px 100px;
+    text-align: center;
+
+}
+
+.svj h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.svj p{
+    font-size: 14px;
+    margin-bottom: 50px;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card-item{
+    width: 260px;
+    padding: 20px;
+    box-shadow: 0 5px 15px #ff6a00;
+    border-radius: 12px;
+    text-align: left;
+    
+}
+.client{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.client img{
+    width: 50px;
+    height: 50px;
+   
+}
+.client h4{
+    margin-bottom: 10px;
+}
+
+.client h5{
+    margin-bottom: 15px;
+    color: #777777;
+}
